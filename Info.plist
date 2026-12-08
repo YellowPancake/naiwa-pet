@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>local.penguinpocket.companion</string>
+    <key>CFBundleExecutable</key><string>PenguinPocket</string>
+    <key>CFBundleIconFile</key><string>MilkFrog.icns</string>
+    <key>CFBundleName</key><string>奶蛙桌宠</string>
+    <key>CFBundleDisplayName</key><string>奶蛙桌宠</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>CFBundleShortVersionString</key><string>0.3.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>仅在点击语音输入后听写聊天内容。</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>将你口述的奶蛙聊天内容转为中文文字。</string>
+</dict>
+</plist>
